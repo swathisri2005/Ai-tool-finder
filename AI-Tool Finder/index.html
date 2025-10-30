@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Tool Finder</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1><i class="fas fa-robot"></i> AI Tool Finder</h1>
+            <p>Find the perfect AI tool for your specific needs</p>
+        </header>
+
+        <main>
+            <div class="search-section">
+                <h2>What do you need help with?</h2>
+                <div class="input-container">
+                    <input type="text" id="requirement-input" placeholder="Describe your requirement (e.g., 'generate images', 'write code')">
+                    <button id="search-btn">Find Tools</button>
+                </div>
+                
+                <div class="categories">
+                    <h3>Or select a category:</h3>
+                    <div class="category-buttons">
+                        <button class="category-btn" data-category="image">Image Generation</button>
+                        <button class="category-btn" data-category="text">Text & Content</button>
+                        <button class="category-btn" data-category="code">Coding & Development</button>
+                        <button class="category-btn" data-category="audio">Audio & Speech</button>
+                        <button class="category-btn" data-category="video">Video Creation</button>
+                        <button class="category-btn" data-category="data">Data Analysis</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="results-section" id="results-container">
+                <!-- Results will be displayed here -->
+            </div>
+        </main>
+
+        <footer>
+            <p>&copy; 2023 AI Tool Finder | Created to help you navigate the AI landscape</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html> 
